@@ -1,0 +1,23 @@
+{
+  "facts": {},
+  "dialogs": [
+    {
+      "ts": 1766423499.6743708,
+      "speaker": "user",
+      "text": "jarvis",
+      "meta": {}
+    },
+    {
+      "ts": 1766423517.0707202,
+      "speaker": "user",
+      "text": "open YOUTUBE",
+      "meta": {}
+    },
+    {
+      "ts": 1766423531.7893417,
+      "speaker": "user",
+      "text": "open youtube",
+      "meta": {}
+    }
+  ]
+}
